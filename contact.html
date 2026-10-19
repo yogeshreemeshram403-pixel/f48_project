@@ -1,89 +1,149 @@
 <!DOCTYPE html>
- <html lang="en">
- <head>
+<html lang="en">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
- </head>
- <style>
-    *{
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="Style.css">
+    <title>Contact | Explore India</title>
 
-    .d1{
-        width: 100%;
-        height: 100vh;
-        padding :10px; 
-    }
-
-    nav{
-      background-color: bisque;
-    }
-    
-    ul{
-        list-style: none;
-        display: flex;
-    }
-
-    li{
-        padding: 10px;
-        width: 200px;
-      }
-
-    li:hover{
-     background-color: rgb(117, 110, 110);
-    }
-
-      a{
-        color:black;
-        text-decoration: none;
-      }
-      .content{
-        width: 100%;
-        height: 90px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-      }
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js" integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s" crossorigin="anonymous"></script>
 
 
-    
- </style>
- <body>
-    <div class="d1">
-    <nav>
-        <ul>
-            <li>
-                <a href="index.html">Home</a> 
-            </li>
+</head>
 
-            <li>
-                <a href="about.html">About</a> 
-            </li>
+<body>
+ 
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <a class="navbar-brand" href="index.html">Home</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav">
+      <li class="nav-item active">
+        <a class="nav-link" href="#">About<span class="sr-only"></span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="destinations.html">Destination</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="services.html">Services</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link " href="#" >Contact</a>
+      </li>
+    </ul>
+  </div>
+</nav>
 
-            <li>
-                <a href="services.html">Services</a> 
-            </li>
+<section class="contact-section py-5">
+  <div class="container">
 
-            <li>
-                <a href="courses.html">Courses</a> 
-            </li>
+    <!-- heading -->
 
-            <li>
-                <a href="#">Contact</a> 
-            </li>
-        </ul>
-    </nav>
-    
-    <br>
+    <div class="text-center mb-5">
+      <span class="badge bg-primary px-3 pt-2 mb-2">Get In Touch</span>
+      <h1 class="fw-bold mt-2">Contact
+        <span class="text-primary">Us</span>
+        </h1>
+        <p class="text-secondary">Have any questions? we'd love to hear from you. feel free to contact us anytime</p>
 
-    <div class="content">
-        <h1 style="color: green; font-size:100px;"> contact</h1>
-    </div>
-    
-    </div>
-    
- </body>
- </html>
+        <div class="row g-4">
+
+          <div class="col-lg-5">
+            <div class="comtact-info">
+              <h3 class="fw-bold mb-4">Let's Connect</h3>
+              <p class="text-secondary mb-4">WE are always ready to help you. Send us a message or visit us at out location</p>
+
+              <div class="info-box">
+              <div class="icon-box">
+              <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              <div><h6 class="fw-bold mb-1">Location</h6>
+              <p class="text-secondary mb-0">Nagpur, Maharashtra,India</p>
+              </div>
+              </div>
+
+              <div class="info-box">
+              <div class="icon-box">
+               <i class="bi bi-telephone-fill"></i>
+              </div>
+              <div><h6 class="fw-bold mb-1">Phone</h6>
+              <p class="text-secondary mb-0">+91 8459319550</p>
+              </div>
+              </div>
+
+              <div class="info-box">
+              <div class="icon-box">
+              <i class=" bi bi-envelope-fill"></i>
+              </div>
+              <div><h6 class="fw-bold mb-1">Email</h6>
+              <p class="text-secondary mb-0">yogeshreemeshram45@gmail.com</p>
+              </div>
+              </div>
+
+              <div class="mt-4">
+
+                <h6 class="fw-bold mb-3">Follow Us</h6>
+                <div class="d-flex gap-2">
+                  <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+
+                  <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+
+                  <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+
+                  <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="message-box">
+            <h3 class="fw-bold mb-4">Send Message</h3>
+            <form>
+              <div class="row g-3">
+
+                 <div class="col-md-6">
+                  <label class="form-label fw-semibold">Your Name</label>
+                  <input type="text" class="form-control" placeholder="Enter Your Name">
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold">Email Address</label>
+                  <input type="text" class="form-control" placeholder="Enter Your Email">
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold">Phone Number</label>
+                  <input type="text" class="form-control" placeholder="Enter Your Number">
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label fw-semibold">Subject</label>
+                  <input type="text" class="form-control" placeholder="Enter Subject">
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label fw-semibold">Message </label>
+                  <textarea class="form-control" rows="5" placeholder="Write youe message here..."></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-primary px-4 py-2">Send Message
+                      <i class="bi bi-send-fill ms-2"></i>
+                    </button>
+                  </div>
+            </form>
+          </div>
+        </div>
+      </div>
+  </div>
+</section>
+</body>
+</html>

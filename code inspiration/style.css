@@ -1,0 +1,92 @@
+*{
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+
+body{
+    font-family: 'poppins', sans-serif;
+    background-color: white;
+
+}
+
+.coding-section{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.coding-image{
+    width: 430px;
+    height: 650px;
+    position: relative;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvLPMk3YDvlJM9PFZ0bx9iXzzTBOjWjggDAfHwSGENl-qHlI4rCNOzAuA&s=10");
+    background-size: cover;
+    background-position: center;
+}
+
+.coding-image::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.25);
+}
+
+.quote-box{
+    position: absolute;
+    width: 82%;
+    height: 52%;
+    top: 24%;
+    left: 9%;
+    border: 6px solid rgb(45, 245, 45) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.quote-box h1{
+    color: white;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: left;
+    margin: 0;
+    text-shadow: 0 3px 8 px rgba(0,0,0,0.8);
+}
+
+@media(max-width : 768px){
+    .coding-image{
+        width: 380px;
+        height: 580px;
+    }
+    .quote-box h1{
+        font-size: 32px;
+
+    }
+}
+
+
+@media(max-width:567px){
+    .coding-image{
+        width: 100%;
+        max-width: 350px;
+        height: 530px;
+    }
+
+    .quote-box{
+        border-width: 5px;
+        padding: 20px;
+    }
+
+    .quote-box h1{
+        font-size: 27px;
+        line-height: 1.4;
+    }
+
+}

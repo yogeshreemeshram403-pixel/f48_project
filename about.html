@@ -1,89 +1,198 @@
 <!DOCTYPE html>
- <html lang="en">
- <head>
+<html lang="en">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
- </head>
- <style>
-    *{
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="Style.css">
+    <title> About | Explore India</title>
 
-    .d1{
-        width: 100%;
-        height: 100vh;
-        padding :10px; 
-    }
-
-    nav{
-      background-color: bisque;
-    }
-    
-    ul{
-        list-style: none;
-        display: flex;
-    }
-
-    li{
-        padding: 10px;
-        width: 200px;
-      }
-
-    li:hover{
-     background-color: rgb(117, 110, 110);
-    }
-
-      a{
-        color:black;
-        text-decoration: none;
-      }
-      .content{
-        width: 100%;
-        height: 90px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-      }
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js" integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s" crossorigin="anonymous"></script>
 
 
-    
- </style>
- <body>
-    <div class="d1">
-    <nav>
-        <ul>
-            <li>
-                <a href="index.html">Home</a> 
-            </li>
+</head>
 
-            <li>
-                <a href="#">About</a> 
-            </li>
+<body>
+  <!-- navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <a class="navbar-brand" href="index.html">Home</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav">
+      <li class="nav-item active">
+        <a class="nav-link" href="#">About<span class="sr-only"></span></a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="destinations.html">Destinations</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="services.html">Services</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="contact.html">Contact</a>
+      </li>
+    </ul>
+  </div>
+</nav>
 
-            <li>
-                <a href="services.html">Services</a> 
-            </li>
 
-            <li>
-                <a href="courses.html">Courses</a> 
-            </li>
+        
 
-            <li>
-                <a href="contact.html">Contact</a> 
-            </li>
-        </ul>
-    </nav>
-    
-    <br>
-
-    <div class="content">
-        <h1 style="color: green; font-size:100px;"> about </h1>
+<section id="about" class="pt-5">
+  <div class="position-relative" style="height: 70vh; overflow: hidden;">
+    <img src="https://assets.exploreindia.ca/wp-content/uploads/india-agra-taj-mahal-bright-blue-sky.jpg" class="w-100 h-100 object-fit-cover" alt="Explore India">
+    <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50">
+    <div class="position-absolute top-50 start-50 translate-middle text-center text-white w-100 px-3">
+      <span class="badge rounded-pill bg-primary fs-5 px-4 py-3 mb-3">ABOUT EXPLORE INDIA</span>
+      <h1 class="display-2 fw-bold">Discover the 
+        <span class="text-warning">soul of india</span>
+      </h1>
+      <p class="lead fs-4 mt-3">Travel   Culture   Adventure</p>
     </div>
-    
+  </div>
+</section>
+
+<!--who we are--> 
+
+<section class="py-5">
+  <div class="container py-5">
+    <div class="row align-items-center g-5">
+
+      <!-- img -->
+      <div class="col-12 col-lg-6" >
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwIbV3ZkV7kN4j_ACd5KI7SgnM0_QxFGmyUixFYAFjXe1CAyzn7A6128X2&s=10" class="img-fluid rounded-4 shadow-lg w-100"  alt="travel india">
+      </div>
+
+      <!-- !content -->
+     <div class="col-12 col-lg-6">
+      <span class="text-primary fw-bold">WHO WE ARE</span>
+      <h2 class="display-5 fw-bold mt-3">Your Journey Our Passion</h2>
+      <p class="text-secondary lead mt-3">Explore India Is a travel website created to 
+        help travelers discover the beauty and diversity of India</p>
+     
+     <p class="text-secondary"> From beautiful beaches and peaceful mountains to
+       historical forts, cultural cities and natural wonders,
+        India has something for everyone</p>
+
+        <p class="text-secondary">Our goal is to make discovering 
+          new destinations simple, enjoyable and memorable</p>
+          <a href="#mission" class="btn btn-outline-primary btn-lg rounded-pill px-4 mt-2">Discover More
+            <i class="bi bi-arrow-right ms-2"></i>
+          </a>
+          </div>
+          </div>
+          </div>
+</section>
+<!-- our mission> -->
+
+<section id="mission" class="bg-light py-5">
+  <div class="container py-5">
+    <div class="text-center mb-5">
+      <span class="text-primary fw-bold">OUR MISSION</span>
+      <h2 class="display-5 fw-bold mt-2">Making Travel Simple And Memorable</h2>
+      <p class="lead text-secondary">We want every journeyto become a beautiful memory </p>
     </div>
+  </div>
+
+  <div class="row g-4">
+  <!-- <mission> -->
     
- </body>
- </html>
+    <div class="col-12 col-md-4">
+      <div class="card border-0"></div>
+    </div>
+</section>
+
+<!-- why choose us -->
+ <section class="py-5" >
+  <div class="container py-5">
+    <div class="text-center mb-5">
+      <span class="text-primary fw-bold">WHY CHOOSE US</span>
+      <h2 class="display-5 fw-bold mt-2">Travel With Confidence</h2>
+      <p class="lead text-secondary">Everything you need for a better travel experience</p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+       <!--feature -->
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card border-0 shadow-sm rounded-4 text-center h-100 p-4">
+            <div class="display-4 mb-3">  </div>
+            <h5 class="fw-bold">Amazing Destinations</h5>
+            <p class="text-secondary">Discover beautiful places from every corner of India</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card border-0 shadow-sm rounded-4 text-center h-100 p-4">
+            <div class="display-4 mb-3">  </div>
+            <h5 class="fw-bold">Easy Planning</h5>
+            <p class="text-secondary">Find travel ideas and plan your journey easily</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card border-0 shadow-sm rounded-4 text-center h-100 p-4">
+            <div class="display-4 mb-3">  </div>
+            <h5 class="fw-bold">Best Experience</h5>
+            <p class="text-secondary">Explore experience that make your journey special</p>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card border-0 shadow-sm rounded-4 text-center h-100 p-4">
+            <div class="display-4 mb-3">  </div>
+            <h5 class="fw-bold">Trustef Travel</h5>
+            <p class="text-secondary">Travel with confidence and enjoy every moment</p>
+          </div>
+        </div>
+
+        </section>
+ 
+        <!-- stats -->
+
+        <section class="bg-primary text-white py-5">
+          <div class="container py-4">
+            <div class="row text-center g-4">
+              <div class="col-6 col-lg-3">
+                <h2 class="display-5 fw-bold">50+</h2>
+                <p class="mb-0">Destinations</p>
+              </div>
+
+              <div class="col-6 col-lg-3">
+                <h2 class="display-5 fw-bold">10k+</h2>
+                <p class="mb-0">Travelers</p>
+              </div>
+
+              <div class="col-6 col-lg-3">
+                <h2 class="display-5 fw-bold">4.9</h2>
+                <p class="mb-0">Customer Ratings</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- calll to act -->
+<section class="py-5">
+  <div class="container py-5">
+    <div class="bg-light rounded-4 shadow-sm p-4 p-md-5 text-center">
+      <span class="text-primary fw-bold">START YOUR JOURNEY</span>
+      <h2 class="lead text-secondary"> Discover beautiful destinations,
+         experience new cultures and create unforgettable memories</h2>
+         <a href="#destinations" class="btn btn-outline-primary btn-lg rounded-pill px-5 mt-3">Explore Destinations
+          <i class="bi bi-arrow-right ms-2"></i>
+         </a>
+    </div>
+  </div>
+</section>
+    
+
+          
+
+</body>
+</html>
+            

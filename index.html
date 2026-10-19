@@ -1,89 +1,1215 @@
- <!DOCTYPE html>
- <html lang="en">
- <head>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
- </head>
- <style>
-    *{
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-    }
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="Style.css">
+    <title> Home| Explore India</title>
 
-    .d1{
-        width: 100%;
-        height: 100vh;
-        padding :10px; 
-    }
-
-    nav{
-      background-color: bisque;
-    }
-    
-    ul{
-        list-style: none;
-        display: flex;
-    }
-
-    li{
-        padding: 10px;
-        width: 200px;
-      }
-
-    li:hover{
-     background-color: rgb(117, 110, 110);
-    }
-
-      a{
-        color:black;
-        text-decoration: none;
-      }
-      .content{
-        width: 100%;
-        height: 90px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-      }
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"
+        integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.min.js"
+        integrity="sha384-w1Q4orYjBQndcko6MimVbzY0tgp4pWB4lZ7lr30WKz0vr/aWKhXdBNmNb5D92v7s"
+        crossorigin="anonymous"></script>
 
 
-    
- </style>
- <body>
-    <div class="d1">
-    <nav>
-        <ul>
-            <li>
-                <a href="#">Home</a> 
-            </li>
+</head>
 
-            <li>
-                <a href="about.html">About</a> 
-            </li>
-
-            <li>
-                <a href="services.html">Services</a> 
-            </li>
-
-            <li>
-                <a href="courses.html">Courses</a> 
-            </li>
-
-            <li>
-                <a href="contact.html">Contact</a> 
-            </li>
-        </ul>
+<body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#"> ✈️ Home
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item active">
+                        <a class="nav-link" href="about.html">About<span class="sr-only"></span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="destinations.html">Destinations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
     </nav>
-    
-    <br>
 
-    <div class="content">
-        <h1 style="color: green; font-size:100px;"> Home page </h1>
+    <section id="home">
+
+
+
+        <div class="position-relative vh-100 overflow-hidden">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXS9t4Zk8A39OUYcUeUYrprQyLFIsNPC9HsMI0TtdXJw&s=10"
+                class="w-100 h-100 object-fit-cover hero-img" alt="Beautiful India">
+
+
+            <!-- Overlay -->
+
+            <div class="position-absolute top-0 start-0
+                    w-100 h-100 bg-dark opacity-50">
+            </div>
+
+
+
+            <div class="position-absolute top-50 start-50
+                    translate-middle text-center
+                    text-white w-100 px-3">
+
+
+                <span class="badge rounded-pill bg-primary
+                         fs-5 px-4 py-3 mb-3">
+
+                    ✈️ Welcome to Explore India
+
+                </span>
+
+
+                <h1 class="display-1 fw-bold">
+
+                    Discover
+                    <span class="text-warning">
+                        India
+                    </span>
+
+                </h1>
+
+
+                <h2 class="display-5 fw-semibold">
+
+                    Travel • Explore • Experience
+
+                </h2>
+
+
+                <p class="lead fs-4 mx-auto mt-4" style="max-width:800px">
+
+                    Explore beautiful destinations,
+                    amazing places and unforgettable
+                    experiences across India.
+
+                </p>
+
+
+                <div class="mt-4">
+
+                    <a href="#destinations" class="btn btn-primary btn-lg
+                          rounded-pill px-5 me-2">
+
+                        Explore Now
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+
+                    <a href="#categories" class="btn btn-outline-light btn-lg
+                          rounded-pill px-5">
+
+                        View Places
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <section class="bg-light py-5">
+
+            <div class="container">
+
+                <div class="card border-0 shadow-lg
+                        rounded-4 p-3 p-md-5">
+
+
+                    <div class="text-center mb-4">
+
+                        <span class="text-primary fw-bold">
+                            PLAN YOUR TRIP
+                        </span>
+
+                        <h2 class="fw-bold mt-2">
+                            Where Do You Want To Go?
+                        </h2>
+
+                        <p class="text-secondary">
+                            Find your perfect destination in India.
+                        </p>
+
+                    </div>
+
+
+                    <div class="row g-3">
+
+
+                        <div class="col-12 col-lg-4">
+
+                            <div class="input-group">
+
+                                <span class="input-group-text
+                                         bg-primary text-white">
+
+                                    <i class="bi bi-geo-alt"></i>
+
+                                </span>
+
+
+                                <input type="text" class="form-control
+                                          form-control-lg" placeholder="Search destination">
+
+                            </div>
+
+                        </div>
+                        <div class="col-12 col-md-6 col-lg-3">
+
+                            <select class="form-select
+                                       form-select-lg">
+
+                                <option selected>
+                                    Travel Type
+                                </option>
+
+                                <option>
+                                    Adventure
+                                </option>
+
+                                <option>
+                                    Beach
+                                </option>
+
+                                <option>
+                                    Nature
+                                </option>
+
+                                <option>
+                                    Heritage
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="col-12 col-md-6 col-lg-3">
+
+                            <select class="form-select form-select-lg">
+
+                                <option selected>
+                                    Select Budget
+                                </option>
+
+                                <option>
+                                    ₹5,000 - ₹10,000
+                                </option>
+
+                                <option>
+                                    ₹10,000 - ₹20,000
+                                </option>
+
+                                <option>
+                                    ₹20,000+
+                                </option>
+
+                            </select>
+                        </div>
+
+
+                        <div class="col-12 col-lg-2">
+
+                            <button class="btn btn-primary
+                                       btn-lg w-100">
+
+                                <i class="bi bi-search"></i>
+
+                                Search
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section class="py-5">
+
+            <div class="container py-5">
+
+
+                <div class="text-center mb-5">
+
+                    <span class="text-primary fw-bold">
+                        EXPLORE INDIA
+                    </span>
+
+                    <h2 class="display-5 fw-bold mt-2">
+                        Your Journey Begins Here
+                    </h2>
+
+                    <p class="lead text-secondary">
+
+                        Discover the beauty, culture and
+                        adventure of incredible India.
+
+                    </p>
+
+                </div>
+
+
+                <div class="row g-4">
+
+
+                    <!-- CARD 1 -->
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="card h-100 border-0
+                                shadow rounded-4
+                                text-center p-4">
+
+                            <div class="display-2">
+                                🏔️
+                            </div>
+
+
+                            <div class="card-body">
+
+                                <h4 class="fw-bold">
+                                    Beautiful Places
+                                </h4>
+
+                                <p class="text-secondary">
+
+                                    Explore mountains, beaches,
+                                    historical places and beautiful
+                                    cities across India.
+
+                                </p>
+
+
+                                <a href="#destinations" class="btn btn-outline-primary
+                                      rounded-pill">
+
+                                    Discover More →
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CARD 2 -->
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="card h-100 border-0
+                                shadow rounded-4
+                                text-center p-4">
+
+                            <div class="display-2">
+                                ✈️
+                            </div>
+
+
+                            <div class="card-body">
+
+                                <h4 class="fw-bold">
+                                    Easy Travel
+                                </h4>
+
+                                <p class="text-secondary">
+
+                                    Plan your trip easily and enjoy
+                                    a comfortable and memorable
+                                    travel experience.
+
+                                </p>
+
+
+                                <a href="#categories" class="btn btn-outline-primary
+                                      rounded-pill">
+
+                                    Plan Your Trip →
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- CARD 3 -->
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="card h-100 border-0
+                                shadow rounded-4
+                                text-center p-4">
+
+                            <div class="display-2">
+                                📸
+                            </div>
+
+
+                            <div class="card-body">
+
+                                <h4 class="fw-bold">
+                                    Beautiful Memories
+                                </h4>
+
+                                <p class="text-secondary">
+
+                                    Create beautiful memories
+                                    with your friends and family
+                                    while exploring new places.
+
+                                </p>
+
+
+                                <a href="#gallery" class="btn btn-outline-primary
+                                      rounded-pill">
+
+                                    Explore More →
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+        <section id="destinations" class="bg-light py-5">
+
+            <div class="container py-5">
+
+
+                <div class="text-center mb-5">
+
+                    <span class="text-primary fw-bold">
+                        POPULAR DESTINATIONS
+                    </span>
+
+                    <h2 class="display-5 fw-bold mt-2">
+                        Explore Amazing Places
+                    </h2>
+
+                    <p class="lead text-secondary">
+
+                        Discover some of the most beautiful
+                        places in India.
+
+                    </p>
+
+                </div>
+
+                <div class="row g-4">
+
+
+                    <!-- GOA -->
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="card border-0 shadow
+                                rounded-4 overflow-hidden
+                                h-100">
+
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1ZPR-2btSk38xAho5YpBVA2TskJ-J8-RgwKpX2UdepQ&s=10"
+                                class="card-img-top" style="height:350px;
+                                    object-fit:cover;" alt="Goa">
+
+
+                            <div class="card-body p-4">
+
+                                <h3 class="fw-bold">
+                                    Goa
+                                </h3>
+
+                                <p class="text-secondary">
+
+                                    🏖️ Beaches • Sunsets • Adventure
+
+                                </p>
+
+
+                                <a href="#" class="btn btn-primary
+                                      rounded-pill">
+
+                                    Explore Goa →
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- KERALA -->
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="card border-0 shadow
+                                rounded-4 overflow-hidden
+                                h-100">
+
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTLqkD-pZ4KkXDeQ9-nufD6zPYFnDjn_4S8w_-TntPDA&s=10"
+                                class="card-img-top" style="height:350px;
+                                    object-fit:cover;" alt="Kerala">
+
+
+                            <div class="card-body p-4">
+
+                                <h3 class="fw-bold">
+                                    Kerala
+                                </h3>
+
+                                <p class="text-secondary">
+
+                                    🌿 Backwaters • Nature • Culture
+
+                                </p>
+
+
+                                <a href="#" class="btn btn-primary
+                                      rounded-pill">
+
+                                    Explore Kerala →
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- RAJASTHAN -->
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <div class="card border-0 shadow
+                                rounded-4 overflow-hidden
+                                h-100">
+
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKz6i2l2yMTuaR79lPtaEls1Mov7d372qrzo-Ps7iztw&s=10"
+                                class="card-img-top" style="height:350px;
+                                    object-fit:cover;" alt="Rajasthan">
+
+
+                            <div class="card-body p-4">
+
+                                <h3 class="fw-bold">
+                                    Rajasthan
+                                </h3>
+
+                                <p class="text-secondary">
+
+                                    🏛️ Forts • History • Heritage
+
+                                </p>
+
+
+                                <a href="#" class="btn btn-primary
+                                      rounded-pill">
+
+                                    Explore Rajasthan →
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="categories" class="py-5">
+
+            <div class="container py-5">
+
+
+                <div class="text-center mb-5">
+
+                    <span class="text-primary fw-bold">
+                        TRAVEL CATEGORIES
+                    </span>
+
+                    <h2 class="display-5 fw-bold mt-2">
+                        Choose Your Experience
+                    </h2>
+
+                    <p class="lead text-secondary">
+
+                        Choose the type of experience
+                        you want to enjoy.
+
+                    </p>
+
+                </div>
+
+
+                <div class="row g-4">
+
+
+                    <!-- BEACH -->
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+
+                        <div class="card border-0 shadow-sm
+                                rounded-4 text-center
+                                h-100 p-4">
+
+                            <div class="display-2">
+                                🏖️
+                            </div>
+
+                            <h4 class="fw-bold mt-3">
+                                Beach
+                            </h4>
+
+                            <p class="text-secondary">
+
+                                Relax beside beautiful beaches
+                                and enjoy peaceful sunsets.
+
+                            </p>
+
+                            <a href="#" class="text-primary fw-bold
+                                  text-decoration-none">
+
+                                Explore →
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ADVENTURE -->
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+
+                        <div class="card border-0 shadow-sm
+                                rounded-4 text-center
+                                h-100 p-4">
+
+                            <div class="display-2">
+                                🏔️
+                            </div>
+
+                            <h4 class="fw-bold mt-3">
+                                Adventure
+                            </h4>
+
+                            <p class="text-secondary">
+
+                                Experience exciting adventures
+                                and breathtaking views.
+
+                            </p>
+
+                            <a href="#" class="text-primary fw-bold
+                                  text-decoration-none">
+
+                                Explore →
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- NATURE -->
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+
+                        <div class="card border-0 shadow-sm
+                                rounded-4 text-center
+                                h-100 p-4">
+
+                            <div class="display-2">
+                                🌿
+                            </div>
+
+                            <h4 class="fw-bold mt-3">
+                                Nature
+                            </h4>
+
+                            <p class="text-secondary">
+
+                                Enjoy peaceful natural beauty
+                                and refreshing surroundings.
+
+                            </p>
+
+                            <a href="#" class="text-primary fw-bold
+                                  text-decoration-none">
+
+                                Explore →
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- HERITAGE -->
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+
+                        <div class="card border-0 shadow-sm
+                                rounded-4 text-center
+                                h-100 p-4">
+
+                            <div class="display-2">
+                                🏛️
+                            </div>
+
+                            <h4 class="fw-bold mt-3">
+                                Heritage
+                            </h4>
+
+                            <p class="text-secondary">
+
+                                Discover India's rich history,
+                                culture and heritage.
+
+                            </p>
+
+                            <a href="#" class="text-primary fw-bold
+                                  text-decoration-none">
+
+                                Explore →
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="bg-light py-5">
+
+            <div class="container py-5">
+
+                <div class="text-center mb-5">
+
+                    <span class="text-primary fw-bold">
+                        WHY TRAVEL WITH US
+                    </span>
+
+                    <h2 class="display-5 fw-bold mt-2">
+                        Your Journey, Our Responsibility
+                    </h2>
+
+                    <p class="lead text-secondary">
+
+                        We help you discover amazing places,
+                        plan memorable trips and enjoy every
+                        moment of your journey.
+
+                    </p>
+
+                </div>
+
+
+                <div class="row g-4">
+
+
+                    <div class="col-12 col-md-6">
+
+                        <div class="bg-white rounded-4
+                                shadow-sm p-4 h-100">
+
+                            <div class="d-flex
+                                    align-items-center gap-3">
+
+                                <i class="bi bi-check-circle-fill
+                                      text-primary fs-2"></i>
+
+                                <div>
+
+                                    <h5 class="fw-bold mb-1">
+                                        Easy Planning
+                                    </h5>
+
+                                    <p class="text-secondary mb-0">
+                                        Plan your journey easily.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-12 col-md-6">
+
+                        <div class="bg-white rounded-4
+                                shadow-sm p-4 h-100">
+
+                            <div class="d-flex
+                                    align-items-center gap-3">
+
+                                <i class="bi bi-star-fill
+                                      text-primary fs-2"></i>
+
+                                <div>
+
+                                    <h5 class="fw-bold mb-1">
+                                        Best Experiences
+                                    </h5>
+
+                                    <p class="text-secondary mb-0">
+                                        Discover memorable experiences.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-12 col-md-6">
+
+                        <div class="bg-white rounded-4
+                                shadow-sm p-4 h-100">
+
+                            <div class="d-flex
+                                    align-items-center gap-3">
+
+                                <i class="bi bi-shield-check
+                                      text-primary fs-2"></i>
+
+                                <div>
+
+                                    <h5 class="fw-bold mb-1">
+                                        Trusted Service
+                                    </h5>
+
+                                    <p class="text-secondary mb-0">
+                                        Helpful travel information.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="col-12 col-md-6">
+
+                        <div class="bg-white rounded-4
+                                shadow-sm p-4 h-100">
+
+                            <div class="d-flex
+                                    align-items-center gap-3">
+
+                                <i class="bi bi-wallet2
+                                      text-primary fs-2"></i>
+
+                                <div>
+
+                                    <h5 class="fw-bold mb-1">
+                                        Affordable Trips
+                                    </h5>
+
+                                    <p class="text-secondary mb-0">
+                                        Find travel options for every budget.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="gallery" class="py-5">
+
+            <div class="container py-5">
+
+
+                <div class="text-center mb-5">
+
+                    <span class="text-primary fw-bold">
+                        TRAVEL GALLERY
+                    </span>
+
+                    <h2 class="display-5 fw-bold mt-2">
+                        Moments From Incredible India
+                    </h2>
+
+                    <p class="lead text-secondary">
+
+                        Explore beautiful places and
+                        unforgettable moments.
+
+                    </p>
+
+                </div>
+
+
+                <div class="row g-3">
+
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYdr4iFpEep9bI-UxLLu0VOAAI1d8ph2ydKrgd-mAz9Q&s=10"
+                            class="img-fluid rounded-4 shadow
+                                w-100" style="height:300px;
+                                object-fit:cover;" alt="Goa">
+
+                    </div>
+
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQdv5WTN637_L3Di6duLGb-tUlhoCwtbfn-B6A_Kscig&s=10"
+                            class="img-fluid rounded-4 shadow
+                                w-100" style="height:300px;
+                                object-fit:cover;" alt="Kerala">
+
+                    </div>
+
+
+                    <div class="col-12 col-md-6 col-lg-4">
+
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPWrCbgX2HOuS2So5DKSE-9f22T_56wjrwNslHNfUVAQ&s=10"
+                            class="img-fluid rounded-4 shadow
+                                w-100" style="height:300px;
+                                object-fit:cover;" alt="Rajasthan">
+
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="bg-primary text-white py-5">
+
+            <div class="container py-5">
+
+                <div class="text-center">
+
+                    <i class="bi bi-quote display-1"></i>
+
+                    <h2 class="display-5 fw-bold mt-3">
+
+                        "The world is a book,
+                        and those who do not travel
+                        read only one page."
+
+                    </h2>
+
+                    <p class="lead mt-3 mb-0">
+
+                        Start exploring the incredible
+                        beauty of India.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="py-5">
+
+            <div class="container py-5">
+
+
+                <div class="bg-light rounded-4
+                        shadow-sm p-4 p-md-5
+                        text-center">
+
+
+                    <span class="text-primary fw-bold">
+                        STAY CONNECTED
+                    </span>
+
+
+                    <h2 class="display-5 fw-bold mt-3">
+                        Get Travel Inspiration
+                    </h2>
+
+
+                    <p class="lead text-secondary">
+
+                        Subscribe for travel ideas,
+                        destination inspiration and updates.
+
+                    </p>
+
+
+                    <div class="row justify-content-center mt-4">
+
+                        <div class="col-12 col-md-8 col-lg-6">
+
+                            <div class="input-group">
+
+                                <input type="email" class="form-control
+                                          form-control-lg" placeholder="Enter your email">
+
+
+                                <button class="btn btn-primary
+                                           btn-lg">
+
+                                    Subscribe
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="bg-dark text-white py-5">
+
+            <div class="container">
+
+                <div class="row g-4">
+
+
+                    <div class="col-12 col-lg-5">
+
+                        <h4 class="fw-bold">
+                            ✈️ Explore India
+                        </h4>
+
+                        <p class="text-white-50 mt-3">
+
+                            Discover beautiful destinations,
+                            amazing experiences and the
+                            incredible culture of India.
+
+                        </p>
+
+
+                        <div class="mt-3">
+
+                            <a href="#" class="text-white fs-4 me-3">
+
+                                <i class="bi bi-facebook"></i>
+
+                            </a>
+
+
+                            <a href="#" class="text-white fs-4 me-3">
+
+                                <i class="bi bi-instagram"></i>
+
+                            </a>
+
+
+                            <a href="#" class="text-white fs-4 me-3">
+
+                                <i class="bi bi-twitter"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+  <div class="col-6 col-lg-2">
+
+         <h5 class="fw-bold">
+                Quick Links
+          </h5>
+
+          <ul class="list-unstyled mt-3">
+
+         <li class="mb-2">
+          <a href="#home" class="text-white-50 text-decoration-none">
+                 Home
+              </a>
+         </li>
+
+          <li class="mb-2">
+           <a href="about.html" class="text-white-50 text-decoration-none">
+               About
+             </a>
+         </li>
+
+         <li class="mb-2">
+         <a href="services.html" class="text-white-50 text-decoration-none">
+          Services
+         </a>
+          </li>
+
+         <li>
+          <a href="contact.html" class="text-white-50 text-decoration-none">
+            Contact
+          </a>
+        </li>
+
+        </ul>
+
+          </div>
+
+
+         <div class="col-6 col-lg-2">
+
+         <h5 class="fw-bold">
+          Explore
+         </h5>
+
+         <ul class="list-unstyled mt-3">
+
+          <li class="mb-2 text-white-50">
+            Goa
+        </li>
+                            
+
+        <li class="mb-2 text-white-50">
+         Kerala
+         </li>
+
+      <li class="mb-2 text-white-50">
+         Rajasthan
+      </li>
+
+     <li class="text-white-50">
+        India
+     </li>
+
+     </ul>
+
     </div>
-    
-    </div>
-    
- </body>
- </html>
+
+
+    <div class="col-12 col-lg-3">
+
+     <h5 class="fw-bold">
+          Contact
+     </h5>
+
+                        <p class="text-white-50 mt-3 mb-2">
+
+                            <i class="bi bi-envelope me-2"></i>
+
+                            yogeshreemeshram403@gmail.com
+
+                        </p>
+
+
+                        <p class="text-white-50">
+
+                            <i class="bi bi-telephone me-2"></i>+91 8459319550
+
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+                <hr class="border-secondary my-4">
+
+
+                <div class="text-center text-white-50">
+
+                    © 2026 Explore India.
+                    All Rights Reserved.
+
+                </div>
+
+            </div>
+
+        </footer>
+
+
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+</body>
+
+</html>
